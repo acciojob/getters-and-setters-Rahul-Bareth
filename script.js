@@ -5,7 +5,7 @@ class Person {
 		this._age = age;
 	}
 
-	get name {
+	get name(){
 		return this._name;
 	}
 
@@ -17,7 +17,7 @@ class Person {
     return this._age;
    }
 
-   get age(age) {
+   set age(age) {
 	   this._age = age;
    }
 
